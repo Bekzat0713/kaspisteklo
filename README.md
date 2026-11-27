@@ -51,7 +51,7 @@ site as demonstration/illustrative content.
 | What | Where |
 |---|---|
 | Addresses per city, email | `config/site.ts` → `branches[].address`, `contacts` |
-| **Almaty** (added at client's request): phone, WhatsApp, Instagram, address | `config/site.ts` → `branches` (id `almaty`) — until set, the site shows «уточняется» and hides Almaty's WhatsApp buttons |
+| Almaty Instagram and address | `config/site.ts` → `branches` (id `almaty`) — phone and WhatsApp were supplied by the client on 2026-11-27 |
 | Production domain | `config/site.ts` → `url` |
 | Any photo (products, about, manufacturing, gallery) | `config/media.ts` → `images` |
 | Product copy | `data/products.ts` |

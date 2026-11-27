@@ -53,12 +53,12 @@ const branches: Branch[] = [
     note: "Бесплатный замер и установка",
   },
   {
-    // Added at the client's request. Contacts not provided yet — fill in when confirmed.
+    // Almaty number supplied by the client on 2026-11-27.
     id: "almaty",
     city: "Алматы",
     cityIn: "Алматы",
-    phone: null,
-    whatsapp: null,
+    phone: "+7 777 091 08 88",
+    whatsapp: "77770910888",
     instagram: null,
     address: null,
     note: null,
